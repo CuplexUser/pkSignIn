@@ -42,5 +42,10 @@
   "allowScripts": {
     "unrs-resolver@1.13.0": true,
     "esbuild@0.28.2": true
+  },
+  "overrides": {
+    "@ts-morph/common": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
